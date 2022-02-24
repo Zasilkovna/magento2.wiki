@@ -50,9 +50,9 @@ Na této stránce najdete seznam všech zemí, do kterých Zásilkovna doručuje
 2. V _detailu země_ najdete seznam všech dopravců, které do této země doručují.
 3. Vyberte dopravce a povolte volbu _Use carrier_.
 4. Nastavte všechny potřebné parametry dopravce:
-> Carrier name - název dopravce, jak se bude zobrazovat v košíku
-> Free shipment threshold - vyplňte částku od které bude dopravné zdarma
-> Zadejte max.hmotnost zásilky a cenu za doručení.  Kliknutím na tlačítko _Add_ můžete zadat více cen pro různé hmotnosti.
+ * Carrier name - název dopravce, jak se bude zobrazovat v košíku
+ * Free shipment threshold - vyplňte částku od které bude dopravné zdarma
+ * Zadejte max.hmotnost zásilky a cenu za doručení.  Kliknutím na tlačítko _Add_ můžete zadat více cen pro různé hmotnosti.
 
 Pro uložení nastavení všech dopravců ve vybrané zemi klikněte na tlačítko _Save_ .
 Cenová pravidla nastavte pro všechny dopravce, které chcete v e-shopu nabízet. 
