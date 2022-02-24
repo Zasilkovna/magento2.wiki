@@ -68,4 +68,5 @@ Export do CSV souboru provedete kliknutím na tlačítko "Export" v pravé horn�
 - CSV - all records - exportuje všechny záznamy 
 
 # Omezení modulu
-V současné době modul nepodporuje: doručení na adresu mimo EU, dopravce kteří mají zakázanou dobírku, večerní doručení Praha, Brno, Ostrava, Bratislava.
+* V současné době modul nepodporuje: doručení na adresu mimo EU, dopravce kteří mají zakázanou dobírku, večerní doručení Praha, Brno, Ostrava, Bratislava.
+* Modul podporuje pouze *** defaultní košík**, který je součástí výchozí instalace Magento. Modul bohužel nepodporuje OPC třetích stran. 
